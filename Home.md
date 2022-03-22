@@ -5,7 +5,7 @@ Contributions:
 
 ## Table of contents
 1. [[Requirements|Requirements]]
-1. Time Evolution Code
-1. Readout Correction
-1. Post Selection
-1. Pauli Twirling
+1. [[Time Evolution Code|Time Evolution Code]]
+1. [[Readout Correction|Readout Correction]]
+1. [[Post Selection|Post Selection]]
+1. [[Pauli Twirling|Pauli Twirling]]
